@@ -19,8 +19,7 @@ Best regards,
 
 [Your Name]
 
-- Improved prompt:
-I am a project manager at [COMPANY_NAME], a [COMPANY_SIZE]-person company that makes lamps and light fittings. In 5 weeks, [COMPANY_NAME] is moving its headquarters from [CURRENT_LOCATION] to [DESTINATION_LOCATION], and I have decided to relocate with my family of four.
+- Improved prompt: I am a project manager at [COMPANY_NAME], a [COMPANY_SIZE]-person company that makes lamps and light fittings. In 5 weeks, [COMPANY_NAME] is moving its headquarters from [CURRENT_LOCATION] to [DESTINATION_LOCATION], and I have decided to relocate with my family of four.
 
 Write a polite, professional email to my manager, [MANAGER_NAME], asking for the next steps and logistics for the move—specifically the exact departure date and time, what we need to prepare, and what relocation expenses are covered for a family of four. Also, briefly ask how we should handle the transition around the [PRODUCT_NAME] launch for [CLIENT_NAME], which is scheduled for 6 weeks from now and is currently facing delays.
 
@@ -46,10 +45,7 @@ Best regards,
 [Your Name]
 
 - What made the difference:
-  - Context: Providing my role, company size, family situation (relocating with a partner and two children), and my overlapping deadline for the delayed AUBE lamp launch gave the AI specific, real-world details to build the message around.
-  - Goal: Clarified my exact objective—to get the relocation logistics (departure date/time, required preparations, and family coverage) and align on how to manage the product launch transition.
-  - Constraints: Specified a polite, professional tone and restricted the response to the email text only.
-  - Format: Requested the final email inside a code block so it is cleanly structured and ready to copy-paste.
+  By combining specific context (role, family relocation details, and the overlapping delayed client project) with a clear goal (requesting relocation logistics and launch transition alignment), strict constraints (polite, professional tone with email-only output), and a code block format, the prompt gives the AI everything needed to generate a tailored, copy-paste-ready email.
 
 MESSAGE 2
 - Tool used: Gemini
@@ -104,6 +100,9 @@ We are a family of 4 (two adults and two school-age kids) packing to relocate in
 
 > **Nut-Free Check:** Use pre-packaged, nut-free verified staples and avoid bulk bins or unverified bakery/sauce items to prevent cross-contact.
 
+- What made the difference:
+I provided context on my family size, move, and guest dinner, set a clear goal for meal ideas with strict nut-free constraints, and enforced a bulleted list format showing prep times and main ingredients.
+
 MESSAGE 3
 - Tool used: Gemini
 - Original prompt: explain pensions
@@ -153,3 +152,6 @@ Now that it's time to rest, Grandma doesn't have to go to work anymore. Instead,
 * **Save a little at a time:** Dropping coins in little by little adds up into something big.
 * **Work now, rest later:** Saving while working helps pay for grown-up rest days.
 * **Share the treasure:** Grandma uses her jar money for everyday needs and fun treats.
+
+- What made the difference:
+I tailored the prompt for a 6-year-old audience, added constraints for a playful tone without made-up rules, guided the model using a "coins in a jar" example, and enforced an output format of a simple analogy followed by a key takeaways list.

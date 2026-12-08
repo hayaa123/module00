@@ -1,27 +1,25 @@
 1. NOTICE PERIOD IN THE LEASE
-Article 6.1 ("Notice given by the tenant") specifies a notice period of three (3) months. Notice must be given by recorded delivery with acknowledgement of receipt, by bailiff's notice, or delivered by hand against a signed receipt.
+Article 6.1 of the tenancy agreement specifies a standard notice period of three (3) months for the tenant. Notice must be delivered by recorded delivery with acknowledgement of receipt, by bailiff's notice, or by hand against a signed receipt.
 
 2. REDUCED NOTICE PERIOD
 - Possible: yes
-- Reason(s): 
-  1. High-demand rental area: The rented home is located in Light City (Ursa Minor Beta), which is explicitly listed in the Appendix as a high-demand rental area.
-  2. Employer relocation: You are being relocated by your employer (Lumio is moving its headquarters from Light City to Magrathea, and you are following your company).
+- Reason(s): You are being relocated by your employer (moving headquarters from [CURRENT_LOCATION] to [DESTINATION_LOCATION]). Additionally, if your flat's `<address>` is located in one of the listed high-demand rental areas (Light City, Port Brasta, Han Wavel, or the Administrative capital of the Vogsphere), that would also independently qualify you.
 - Article(s) of the Housing Code: 
-  - Article L-213, 1°: "The notice period is reduced to one month in the following cases: 1° the home is located in a high-demand rental area, as listed in the appendix to this title;" (supported by the APPENDIX — High-demand rental areas: "- Light City (Ursa Minor Beta)").
-  - Article L-213, 2°: "2° the tenant gets a first job, is relocated by their employer, loses their job, or finds a new job after losing one;"
-  - Note on mandatory procedure (Article L-213): "A tenant who claims a reduced notice period must state the reason in their notice letter and provide proof of it when sending the letter. Otherwise, the three-month notice period applies." (Supported by Article L-210: "Its provisions are mandatory: no contract may depart from them to the detriment of the tenant.")
+  - Article L-210 ("Its provisions are mandatory: no contract may depart from them to the detriment of the tenant.")
+  - Article L-212 ("The tenant must then respect a notice period of three months, except in the cases provided for in Article L-213.")
+  - Article L-213 ("The notice period is reduced to one month in the following cases: 1° the home is located in a high-demand rental area, as listed in the appendix to this title; 2° the tenant gets a first job, is relocated by their employer, loses their job, or finds a new job after losing one... A tenant who claims a reduced notice period must state the reason in their notice letter and provide proof of it when sending the letter.")
 
 3. EARLIEST DEPARTURE
 - Letter sent: today
-- Estimated receipt by the landlord: in 0 days (if delivered by hand against a signed receipt today) or in a few days (if sent by recorded delivery with acknowledgement of receipt; neither document specifies a fixed postal transit time).
-- Earliest possible departure: in 1 month from the day the landlord receives the notice letter (Article L-214: "The notice period starts on the day the landlord RECEIVES the notice letter.").
+- Estimated receipt by the landlord: in 0 days (if delivered by hand against a signed receipt or via bailiff's notice today) or in a few days (if sent by recorded delivery with acknowledgement of receipt; the provided documents do not specify an exact postal transit duration).
+- Earliest possible departure: in 1 month (plus any postal delivery days if sent by recorded delivery)
 - Compatible with the move in 5 weeks: yes
-- Explanation: Five (5) weeks equals 35 days, whereas a 1-month notice period is 28 to 31 days. Even if sending the notice by recorded delivery takes a few days to arrive, a 1-month notice period starting upon receipt will still end within or before your 5-week moving window (especially if delivered by hand today against a signed receipt, which starts the 1-month clock immediately, giving you a 4 to 7 day buffer before your move in 5 weeks). To ensure the 1-month period applies, you must state your reason(s) in the notice letter and attach proof (e.g., official relocation documentation from Lumio and/or proof that the property is in Light City) when sending it.
+- Explanation: Under Article L-214, the 1-month reduced notice period begins on the exact day the landlord receives the notice letter. Because 5 weeks equals 35 days and 1 calendar month is 28 to 31 days, your notice period will expire within the 5-week window (leaving roughly 4 to 7 days of buffer if delivered by hand or bailiff today, or slightly less depending on postal delivery time if sent by recorded delivery). To guarantee the 1-month period applies, you must explicitly state your employer relocation in the notice letter and attach proof of the relocation when sending/delivering it (Article L-213). Under Article L-215, you will only owe rent and charges for this 1-month notice period.
 
 4. FORBIDDEN CLAUSES
 | Lease clause (article) | What it says | Housing Code article that forbids it |
 |------------------------|--------------|--------------------------------------|
-| Article 4.1 — Method of payment | "The tenant agrees to pay the rent exclusively by direct debit from their bank account" | Article L-220, a) ("Any clause in a tenancy agreement is deemed unwritten if it: a) requires the tenant to pay the rent by direct debit;") |
-| Article 4.2 — Late payment | "Any late payment will automatically incur a penalty equal to 10% of the rent, per week of delay." | Article L-220, b) ("Any clause in a tenancy agreement is deemed unwritten if it: b) provides for penalties or fines for late payment of rent or charges;") |
-| Article 7.3 — Insurance | "The tenant must insure the home exclusively with VOGON INSURANCE, exclusive partner of Vogsphere Lettings." | Article L-220, d) ("Any clause in a tenancy agreement is deemed unwritten if it: d) requires the tenant to take out insurance with an insurer chosen by the landlord;") |
-| Article 7.5 — Pets | "Keeping any pet whatsoever in the home is strictly forbidden." | Article L-220, c) ("Any clause in a tenancy agreement is deemed unwritten if it: c) forbids the tenant from keeping a pet, except for species classified as dangerous (in particular the Ravenous Bugblatter Beast of Traal);") |
+| Article 4.1 — Method of payment | Requires the tenant to pay rent exclusively by direct debit from their bank account. | Article L-220(a) (deems unwritten any clause that "requires the tenant to pay the rent by direct debit") |
+| Article 4.2 — Late payment | Imposes an automatic penalty equal to 10% of the rent per week of delay for any late payment. | Article L-220(b) (deems unwritten any clause that "provides for penalties or fines for late payment of rent or charges") |
+| Article 7.3 — Insurance | Requires the tenant to insure the home exclusively with Vogon Insurance, the agency's exclusive partner. | Article L-220(d) (deems unwritten any clause that "requires the tenant to take out insurance with an insurer chosen by the landlord") |
+| Article 7.5 — Pets | Strictly forbids keeping any pet whatsoever in the home. | Article L-220(c) (deems unwritten any clause that "forbids the tenant from keeping a pet, except for species classified as dangerous (in particular the Ravenous Bugblatter Beast of Traal)") |
